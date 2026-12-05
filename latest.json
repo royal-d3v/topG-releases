@@ -1,10 +1,10 @@
 {
-  "version": "1.0.3",
-  "versionCode": 1000003,
-  "downloadUrl": "https://github.com/royal-d3v/topG-releases/releases/download/v1.0.3/topg.apk",
-  "releaseNotes": "Release v1.0.3",
+  "version": "1.0.4",
+  "versionCode": 1000004,
+  "downloadUrl": "https://github.com/royal-d3v/topG-releases/releases/download/v1.0.4/topg.apk",
+  "releaseNotes": "Release v1.0.4",
   "forceUpdate": false,
-  "minimumSupportedVersion": "1.0.3",
+  "minimumSupportedVersion": "1.0.4",
   "runtimeVersion": "fingerprint",
-  "publishedAt": "2026-12-05T13:32:25.522Z"
+  "publishedAt": "2026-12-05T19:50:54.431Z"
 }
