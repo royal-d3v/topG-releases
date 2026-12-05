@@ -1,10 +1,10 @@
 {
-  "version": "1.0.4",
-  "versionCode": 1000004,
-  "downloadUrl": "https://github.com/royal-d3v/topG-releases/releases/download/v1.0.4/topg.apk",
-  "releaseNotes": "Release v1.0.4",
+  "version": "1.0.5",
+  "versionCode": 1000005,
+  "downloadUrl": "https://github.com/royal-d3v/topG-releases/releases/download/v1.0.5/topg.apk",
+  "releaseNotes": "- v1.0.5: fix war phase priority, CWL round tabs, launcher icons, runtime version, release notes",
   "forceUpdate": false,
-  "minimumSupportedVersion": "1.0.4",
+  "minimumSupportedVersion": "1.0.5",
   "runtimeVersion": "fingerprint",
-  "publishedAt": "2026-12-05T19:50:54.431Z"
+  "publishedAt": "2026-12-05T21:01:03.055Z"
 }
