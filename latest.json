@@ -1,10 +1,10 @@
 {
-  "version": "1.0.6",
-  "versionCode": 1000006,
-  "downloadUrl": "https://github.com/royal-d3v/topG-releases/releases/download/v1.0.6/topg.apk",
-  "releaseNotes": "- v1.0.6: fix About runtime version layout, What's New release notes, and zoomed launcher icons",
+  "version": "1.0.7",
+  "versionCode": 1000007,
+  "downloadUrl": "https://github.com/royal-d3v/topG-releases/releases/download/v1.0.7/topg.apk",
+  "releaseNotes": "- v1.0.7: pin runtimeVersion to 1.0.0 for reliable OTA, tweak Invite sheet, refresh icons",
   "forceUpdate": false,
-  "minimumSupportedVersion": "1.0.6",
+  "minimumSupportedVersion": "1.0.7",
   "runtimeVersion": "fingerprint",
-  "publishedAt": "2026-12-05T22:20:16.309Z"
+  "publishedAt": "2026-12-06T00:09:48.278Z"
 }
