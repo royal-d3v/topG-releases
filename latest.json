@@ -1,10 +1,10 @@
 {
-  "version": "1.0.11",
-  "versionCode": 1000011,
-  "downloadUrl": "https://github.com/royal-d3v/topG-releases/releases/download/v1.0.11/topg.apk",
-  "releaseNotes": "- feat: add background music + coachmark audio, icons 7-8\n- feat: implement war attack TH/lineup diff and CWL orient fix\n- feat: redesign war details page with component cards\n- fix: resolve lint errors and improve profile About accordion\n- fix: resolve react-hooks/set-state-in-effect lint errors",
+  "version": "1.0.12",
+  "versionCode": 1000012,
+  "downloadUrl": "https://github.com/royal-d3v/topG-releases/releases/download/v1.0.12/topg.apk",
+  "releaseNotes": "- bump: runtimeVersion 1.1.1 for expo-audio native module\n- bump: version 1.0.12, versionCode 1000012\n- fix: regenerate adaptive icons for icon7 & icon8 (JPG sources)\n- feat: add volume slider to settings audio section",
   "forceUpdate": false,
-  "minimumSupportedVersion": "1.0.11",
+  "minimumSupportedVersion": "1.0.12",
   "runtimeVersion": "fingerprint",
-  "publishedAt": "2026-12-11T14:29:10.569Z"
+  "publishedAt": "2026-12-11T21:47:57.604Z"
 }
