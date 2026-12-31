@@ -1,10 +1,10 @@
 {
-  "version": "1.0.13",
-  "versionCode": 1000013,
-  "downloadUrl": "https://github.com/royal-d3v/topG-releases/releases/download/v1.0.13/topg-v1.0.13.apk",
-  "releaseNotes": "- feat: profile My Tasks, Clash Time, skeleton loading; bump v1.0.13",
+  "version": "1.0.14",
+  "versionCode": 1000014,
+  "downloadUrl": "https://github.com/royal-d3v/topG-releases/releases/download/v1.0.14/topg-v1.0.14.apk",
+  "releaseNotes": "- feat: add Sentry, fix audio, Clash Time, country flags, keyboard sheet; bump to 1.0.14",
   "forceUpdate": false,
-  "minimumSupportedVersion": "1.0.13",
+  "minimumSupportedVersion": "1.0.14",
   "runtimeVersion": "fingerprint",
-  "publishedAt": "2026-12-31T00:28:18.542Z"
+  "publishedAt": "2026-12-31T11:51:28.568Z"
 }
