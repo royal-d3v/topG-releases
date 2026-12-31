@@ -1,10 +1,10 @@
 {
-  "version": "1.0.12",
-  "versionCode": 1000012,
-  "downloadUrl": "https://github.com/royal-d3v/topG-releases/releases/download/v1.0.12/topg.apk",
-  "releaseNotes": "- bump: runtimeVersion 1.1.1 for expo-audio native module\n- bump: version 1.0.12, versionCode 1000012\n- fix: regenerate adaptive icons for icon7 & icon8 (JPG sources)\n- feat: add volume slider to settings audio section",
+  "version": "1.0.13",
+  "versionCode": 1000013,
+  "downloadUrl": "https://github.com/royal-d3v/topG-releases/releases/download/v1.0.13/topg-v1.0.13.apk",
+  "releaseNotes": "- feat: profile My Tasks, Clash Time, skeleton loading; bump v1.0.13",
   "forceUpdate": false,
-  "minimumSupportedVersion": "1.0.12",
+  "minimumSupportedVersion": "1.0.13",
   "runtimeVersion": "fingerprint",
-  "publishedAt": "2026-12-11T21:47:57.604Z"
+  "publishedAt": "2026-12-31T00:28:18.542Z"
 }
